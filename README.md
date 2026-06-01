@@ -1,7 +1,3 @@
-Tentu, berikut adalah berkas **README.md** yang dirancang secara profesional dan terstruktur dengan prinsip *Clean Architecture* untuk proyek Android Anda yang bernama **StoreAbdhu**:
-
----
-
 # StoreAbdhu - Android Application
 
 **StoreAbdhu** adalah aplikasi Android berbasis e-commerce atau manajemen toko yang dibangun dengan fokus pada performa, skalabilitas, dan kode yang mudah dipelihara. Proyek ini mengimplementasikan prinsip **Clean Architecture** untuk memisahkan logika bisnis inti dari kerangka kerja (framework) Android.
