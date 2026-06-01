@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AddActivity">
+
+    <TextView
+        android:id="@+id/txtAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="18sp"
+        android:layout_centerHorizontal="true"
+        android:textStyle="bold"
+        android:text="Add Product"
+        android:layout_marginTop="50dp"
+        android:textColor="@color/green" />
+
+    <EditText
+        android:id="@+id/productName"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@+id/txtAdd"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="30dp"
+        android:background="@drawable/border_style"
+        android:drawableLeft="@android:drawable/star_big_on"
+        android:drawableTint="@color/blue"
+        android:hint=" Product Name"
+        android:textColorHint="@color/red"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/productPrice"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@+id/productName"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"
+        android:background="@drawable/border_style"
+        android:drawableLeft="@android:drawable/ic_popup_sync"
+        android:drawableTint="@color/blue"
+        android:hint=" Product Price"
+        android:textColorHint="@color/red"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/pricePromo"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@+id/productPrice"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"
+        android:background="@drawable/border_style"
+        android:drawableLeft="@android:drawable/star_big_off"
+        android:drawableTint="@color/blue"
+        android:hint=" Promo"
+        android:textColorHint="@color/red"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/productDesc"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:layout_below="@+id/pricePromo"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"
+        android:background="@drawable/border_style"
+        android:drawableLeft="@android:drawable/ic_menu_add"
+        android:drawableTint="@color/blue"
+        android:hint=" Description"
+        android:textColorHint="@color/red"
+        android:textStyle="bold" />
+
+    <EditText
+        android:id="@+id/productImage"
+        android:layout_width="match_parent"
+        android:layout_height="48dp"
+        android:layout_below="@+id/productDesc"
+        android:layout_marginStart="30dp"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="30dp"
+        android:background="@drawable/border_style"
+        android:drawableLeft="@android:drawable/ic_input_get"
+        android:drawableTint="@color/blue"
+        android:hint=" Image URL"
+        android:textColorHint="@color/red"
+        android:textStyle="bold" />
+
+
+    <TableLayout
+        android:id="@+id/tblButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="75dp"
+        android:layout_centerHorizontal="true"
+        android:layout_below="@id/productImage">
+
+        <TableRow
+            android:layout_marginStart="50dp"
+            >
+
+            <Button
+                android:id="@+id/btnAdd"
+                android:layout_width="150dp"
+                android:layout_height="55dp"
+                android:layout_marginEnd="10dp"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:drawableTint="@color/white"
+                android:background="@drawable/border_style"
+                android:drawableRight="@android:drawable/ic_input_add"
+                android:text="Add Product" />
+
+            <Button
+                android:id="@+id/btnBack"
+                android:layout_width="150dp"
+                android:layout_height="55dp"
+
+                android:drawableTint="@color/white"
+                android:textStyle="bold"
+                android:textColor="@color/white"
+                android:background="@drawable/border_style"
+                android:drawableRight="@android:drawable/ic_menu_zoom"
+                android:text="List Product" />
+        </TableRow>
+
+    </TableLayout>
+
+
+
+
+</RelativeLayout>
